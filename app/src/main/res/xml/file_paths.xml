@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-path name="external_files" path="." />
+    <external-path name="pictures" path="Pictures/" />
+    <external-path name="status_saver" path="Pictures/StatusSaver/" />
+    <external-path name="whatsapp_status" path="WhatsApp/Media/.Statuses/" />
+    <external-path name="whatsapp_business_status" path="WhatsApp Business/Media/.Statuses/" />
+    <root-path name="root" path="." />
+</paths>
